@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__azure-devops__repo_list_branches_by_repo",
+      "mcp__azure-devops__repo_get_repo_by_name_or_id",
+      "WebFetch(domain:aka.ms)",
+      "WebFetch(domain:aspire.dev)",
+      "Bash(npm install:*)",
+      "Bash(npm audit:*)",
+      "Bash(xargs ls:*)",
+      "Bash(dotnet ef:*)",
+      "Bash(dotnet build:*)",
+      "Bash(npm run:*)",
+      "Bash(git rm:*)"
+    ]
+  }
+}

@@ -1,0 +1,22 @@
+services:
+  api:
+    image: ghcr.io/vdekercd/arctiq/api:latest
+    volumes:
+      - arctiq-data:/data
+    environment:
+      - ASPNETCORE_ENVIRONMENT=Production
+      - ConnectionStrings__DefaultConnection=Data Source=/data/arctiq.db
+      - Cors__AllowedOrigins__0=http://localhost:3000
+      - ARCTIQ_MASTER_KEY=${ARCTIQ_MASTER_KEY}
+    restart: unless-stopped
+
+  ui:
+    image: ghcr.io/vdekercd/arctiq/ui:latest
+    ports:
+      - "3000:80"
+    depends_on:
+      - api
+    restart: unless-stopped
+
+volumes:
+  arctiq-data:
