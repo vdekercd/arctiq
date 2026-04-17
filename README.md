@@ -10,10 +10,17 @@
 </p>
 
 <p align="center">
+  <img src="https://img.shields.io/badge/status-alpha-orange" alt="Alpha" />
+</p>
+
+> **Alpha software** — Arctiq is in early development. Expect breaking changes. Contributors are welcome!
+
+<p align="center">
   <a href="#quick-start">Quick Start</a> &middot;
   <a href="#features">Features</a> &middot;
   <a href="#configuration">Configuration</a> &middot;
   <a href="#development">Development</a> &middot;
+  <a href="#contributing">Contributing</a> &middot;
   <a href="#license">License</a>
 </p>
 
